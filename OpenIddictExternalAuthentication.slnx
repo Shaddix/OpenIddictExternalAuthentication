@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="OpenIddictExternalAuthentication.Example/OpenIddictExternalAuthentication.Example.csproj" />
+  <Project Path="OpenIddictExternalAuthentication.Tests/OpenIddictExternalAuthentication.Tests.csproj" />
+  <Project Path="OpenIddictExternalAuthentication/OpenIddictExternalAuthentication.csproj" />
+</Solution>
